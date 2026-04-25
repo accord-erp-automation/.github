@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest an improvement, workflow, or automation.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow or need
+      description: What job should become easier, faster, safer, or more reliable?
+      placeholder: Describe the operational workflow and who uses it.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should change?
+      placeholder: Describe the desired behavior.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Mobile app
+        - Backend API
+        - ERPNext integration
+        - Scale or printer workflow
+        - Telegram workflow
+        - CI or build
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints or risks
+      description: Mention data, permissions, hardware, timing, offline use, or deployment constraints.

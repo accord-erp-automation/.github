@@ -1,0 +1,49 @@
+name: Bug report
+description: Report incorrect behavior in an Accord ERP Automation project.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect instead?
+      placeholder: Describe the observed behavior and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include commands, screens, devices, payloads, or workflow steps when useful.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Mobile app
+        - Backend API
+        - ERPNext integration
+        - Scale or printer workflow
+        - Telegram workflow
+        - CI or build
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: App version, OS, device, service version, branch, deployment, or ERPNext version.
+      placeholder: "Version / branch / device / OS / deployment"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant logs or attach screenshots. Remove credentials and private data.
+      render: shell
